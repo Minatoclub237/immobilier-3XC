@@ -1,0 +1,6 @@
+{
+  "name": "VELORA - Premium Real Estate",
+  "description": "An immersive luxury digital experience for elite global property investors, featuring fluid scroll interactions and private listing inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
